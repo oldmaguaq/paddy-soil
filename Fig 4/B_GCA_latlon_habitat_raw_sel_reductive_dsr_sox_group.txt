@@ -1,0 +1,76 @@
+lat	lon	group
+23.05	113.17	acid mine drainage sediment
+24.552045	113.745497	acid mine drainage sediment
+24.552045	113.745497	acid mine drainage sediment
+24.552045	113.745497	acid mine drainage sediment
+24.552045	113.745497	acid mine drainage sediment
+25.049111	113.664022	acid mine drainage sediment
+25.049111	113.664022	acid mine drainage sediment
+25.148969	107.500621	acid mine drainage sediment
+25.149451	107.503485	acid mine drainage sediment
+26.533997	112.607511	acid mine drainage sediment
+37.78	-6.82	acid mine drainage sediment
+37.78	-6.82	acid mine drainage sediment
+25.049023	113.664012	acid mine drainage sediment
+25.049023	113.664012	acid mine drainage sediment
+25.049023	113.664012	acid mine drainage sediment
+24.5519	113.74509	acid mine drainage sediment
+43.07	-89.4	bioreactor
+22.2827	114.1368	bioreactor
+22.1315	113.8055	Freshwater sediments
+22.1315	113.8055	Freshwater sediments
+34.7414	-77.1234	Freshwater sediments
+47.9275	119.54638	Freshwater sediments
+47.9275	119.54638	Freshwater sediments
+10.33	-84.85	Freshwater sediments
+10.33	-84.85	Freshwater sediments
+10.33	-84.85	Freshwater sediments
+43.988333	145.651389	Freshwater sediments
+24.2	103.4	Freshwater sediments
+-22.6092	30.1749	Freshwater sediments
+45.499	2.8869	Freshwater sediments
+45.499	2.8869	Freshwater sediments
+-68.4725	78.188	Freshwater sediments
+50.679	-2.192	Freshwater sediments
+34.99562	-98.68895	Freshwater sediments
+30.55503111	35.17672029	groundwater
+37.661915	-121.114554	groundwater
+37.661915	-121.114554	groundwater
+38.69129	-122.54441	groundwater
+38.69129	-122.54441	groundwater
+38.69129	-122.54441	groundwater
+38.70266	-122.51889	groundwater
+38.70266	-122.51889	groundwater
+38.70266	-122.51889	groundwater
+38.70266	-122.51889	groundwater
+51.115	10.448	groundwater
+52.65	-111.38	groundwater
+-28.2242	23.2645	groundwater
+51.1193641	10.4691814	groundwater
+-3.71722	-38.54306	Host-associated
+30.261944	-88.128889	Host-associated
+31.389328	-81.276704	Host-associated
+32.826	34.956	Marine sediment
+-37.78	49.64	Marine sediment
+27.388	-111.2456	Marine sediment
+-34.86208959	179.0573881	Marine sediment
+-34.86208959	179.0573881	Marine sediment
+-34.86208959	179.0573881	Marine sediment
+-34.86208959	179.0573881	Marine sediment
+-34.862587	179.058108	Marine sediment
+9.7712	-104.2789	Marine sediment
+-37.78	49.65	Marine sediment
+-15.16	-13.35	Marine sediment
+12.93	143.62	Marine sediment
+-34.88	-179.08	Marine sediment
+-21.9892	-176.5677	Marine sediment
+22.1	119.3	Marine sediment
+-26.44	153.06	Marine sediment
+42.7355	10.1873	Marine sediment
+22.28	114.17	Soil
+36.14	107.73	Soil
+49	-123	Soil
+43.44	-80.58	Soil
+45.00531354	37.72355993	Soil
+26.5052	-80.2345	Soil
+39.53	-107.78	Soil

@@ -1,0 +1,7 @@
+name	x	y
+SO4	0	6
+SO3	0	5
+S4O6	0	4
+S2O3	0	3
+S/Sn	0	2
+H2S	0	1
